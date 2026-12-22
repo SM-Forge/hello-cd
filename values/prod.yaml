@@ -1,5 +1,5 @@
 # Written by promote.yml (environment=prod): copies the digest from values/staging.yaml.
 replicas: 1
 image:
-  digest: ""
-  tag: ""
+  digest: "sha256:3d8c1415aba61c97784472b01aa05fce98d65d9b3632f44512e06ff230a1f4e6"
+  tag: "v0.1.3"
