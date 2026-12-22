@@ -1,5 +1,5 @@
 # Written by promote.yml (environment=staging). Scale up by hand to test; ArgoCD ignores replicas here.
 replicas: 0
 image:
-  digest: "sha256:8a1424d777b599dae913d65006ff203544b59ec65efaeb471737fc9e2d43293b"
-  tag: "v0.1.2"
+  digest: "sha256:3d8c1415aba61c97784472b01aa05fce98d65d9b3632f44512e06ff230a1f4e6"
+  tag: "v0.1.3"
