@@ -1,4 +1,4 @@
-# SERVICE-cd (deployment template)
+# hello-cd
 
 Created from `SM-Forge/template-service-cd`. Holds what runs where; ArgoCD deploys
 `values/common.yaml` + `values/<env>.yaml` with `oci://ghcr.io/sm-forge/charts/app`.
